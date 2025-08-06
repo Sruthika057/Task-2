@@ -1,0 +1,32 @@
+From: Microsoft Support <account-security@m1crosoft.com>
+To: victim@example.com
+Subject: Urgent: Verify Your Microsoft Account Immediately
+Date: Tue, 06 Aug 2024 10:15:23 +0000
+Message-ID: <20240806.101523.9876543210@m1crosoft.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: 7bit
+
+Received: from mail.m1crosoft.com (mail.fakehost.net [192.168.100.55])
+        by mx.example.com with ESMTP id 123ABC456DEF
+        for <victim@example.com>;
+        Tue, 06 Aug 2024 10:15:24 +0000
+Return-Path: <secure@randomdomain.ru>
+Authentication-Results: mx.example.com; spf=fail smtp.mailfrom=m1crosoft.com; dkim=fail; dmarc=fail
+
+<html>
+<body>
+<p>Dear User,</p>
+
+<p>We detected unusual sign-in activity on your Microsoft account.  
+To keep your account safe, we have temporarily suspended it.</p>
+
+<p>Please <a href="http://fake-login-example.com/security-check" target="_blank">click here</a> to verify your account and restore access within the next 6 hours.</p>
+
+<p>If you do not verify, your account will be permanently locked.</p>
+
+<p>Thank you,<br>
+Microsoft Account Security Team</p>
+
+</body>
+</html>
